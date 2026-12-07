@@ -1,2 +1,2 @@
-# github.io
+# scaioo.github.io
 my personal website
